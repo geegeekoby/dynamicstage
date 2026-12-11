@@ -934,3 +934,7 @@ Every file lives at `/var/mobile/.dynamicstage-<name>` (rootless also checks `/v
 ## 4.5.952
 - /var/mobile/.dynamicstage-settings952-off : no Settings page (gear sheet as in 951)
 - /var/mobile/.dynamicstage-core952-off : back to 4.5.951
+
+## 4.5.953
+- /var/mobile/.dynamicstage-vis953-off : no vis953 lines and the previous-session trace goes back to 80 KB
+- /var/mobile/.dynamicstage-core953-off : back to 4.5.952

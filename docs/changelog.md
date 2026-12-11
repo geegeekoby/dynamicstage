@@ -1,3 +1,6 @@
+## 4.5.953
+- vis953: logging only. Each card's alpha / hidden / window / frame, its app view (in the card, alpha, hidden, frame), the host's hosting flag, the launch placeholder and the remembered picture are now written when a card gets an app, at the existing 2 s hosting check, when the app restarts inside a card (with a hosting recheck 2.5 s later), and when the strip opens. The floating card's base and used frame (and Mini or size) is logged once per change. The previous session's trace kept across a respring grows from 80 KB to 200 KB (max 2500 lines). At most 300 vis953 lines per start. No behaviour change. Off: /var/mobile/.dynamicstage-vis953-off (core953-off steps back to 952).
+
 ## 4.5.952
 - settings952: Stage Settings page inside SpringBoard (gear Quick Settings > Settings). Native iOS half-sheet with a live preview of your stage (split size, floating card size or Mini corner, edge tab height, dim, split bar), Split Size and Edge Tab Height sliders, a Floating Card picker, and switches for Haptics, Keep Alive, Accents, Pill Hint, Dim Behind Stages, Split Bar, Three Stages, Stage Sets and Strip Badges. No preference bundle. Off: /var/mobile/.dynamicstage-settings952-off (core952-off steps back to 951).
 

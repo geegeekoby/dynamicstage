@@ -1,0 +1,9 @@
+4.5.953 vis953 (logging only, from the 4.5.952 log analysis)
+Question: a stage card showed see-through with no app. The 952 log has no line saying what the card / app view / placeholder looked like, and the only 'hosting' check runs once, 2.5 s after hosting starts, so an app that restarted inside a card (Messenger 04:04:22.681, 'bg719 released ... the app relaunched') was never re-checked.
+Lines added (all through DSDiagnosticsRecordFormat; no state is read with side effects):
+- vis953 <why> (state split float keyboard) N card(s), then one line per card: card a/hid/win/frame/parked/hostingApp, hostView inCard/content/a/hid/frame, sceneHost hosting, placeholder, picture.
+- Triggers: card got an app (after 'is on stack slot'), '2 s check' (after the existing 'after two seconds' line), 'app restarted' (bg719Request relaunch branch) + '2.5 s after restart' recheck line (isHostingAnApp / scene / view in card), 'strip opened' (all cards).
+- 'vis953 float frame rest= base= used= mode=' once per change in frameForFloatRest: (base = frame before size833Frame, used = after; mode Mini / Small / Medium / Large).
+- Previous session trace read cap 200 KB / 2500 lines (was 80 KB).
+Cap: 300 vis953 lines per SpringBoard start, then one 'line cap reached' line; the same event for the same app within 0.5 s is skipped.
+Gate DS953On -> DS952On(core952). Off: vis953-off, core953-off. Latch vis953. No behaviour change, no new hooks, ctor identical.
