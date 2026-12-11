@@ -1,3 +1,6 @@
+## 4.5.959
+- prefs959: Settings page keeps only Enabled; Stage Appearance, App Size, Pinned Rows, Close App After, Remembered Recent Apps and the six Features switches (now under Advanced) moved into the redesigned Stage Settings sheet (hero live preview, icon rows, pull-down menus, medium/large detents). Copy-log button in the picker is always hidden. Off: prefs959-off, core959-off.
+
 ## 4.5.958
 - linkstage958: when the pill strip opens it looks once at the pasteboard (change count first, then 'has a link', then the link). If it holds an http(s) link, the strip gets an 'Open copied link' button (a link symbol with the domain). Tapping it puts Safari on a stage with the normal launch path (an empty stage, or a second card next to one other app; if Safari is already on a card it is used) and hands the link to Safari's staged scene, so nothing opens full screen. Without a route the link is dropped and Safari simply stays staged (logged). The button is hidden after use for that copy. No polling; the pasteboard is touched only when the strip opens; only the domain is ever logged (up to 60 lines per start). Off: /var/mobile/.dynamicstage-linkstage958-off (core958-off steps back to 957).
 

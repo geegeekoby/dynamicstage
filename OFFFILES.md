@@ -958,3 +958,7 @@ Every file lives at `/var/mobile/.dynamicstage-<name>` (rootless also checks `/v
 ## 4.5.958
 - /var/mobile/.dynamicstage-linkstage958-off : no Open copied link button, no pasteboard check
 - /var/mobile/.dynamicstage-core958-off : back to 4.5.957
+
+## 4.5.959
+- /var/mobile/.dynamicstage-prefs959-off — old 952 Stage Settings sheet; copy-log button follows hideCopyLogs825 again (Settings page stays reduced)
+- /var/mobile/.dynamicstage-core959-off — back to 4.5.958
