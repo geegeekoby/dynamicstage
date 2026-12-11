@@ -863,3 +863,9 @@ Every file lives at `/var/mobile/.dynamicstage-<name>` (rootless also checks `/v
 - /var/mobile/.dynamicstage-perf918-off : 900+ feature checks uncached again (917 behaviour)
 - /var/mobile/.dynamicstage-core918-off : Back to 4.5.917
 - Latch: perf918 (/var/mobile/.dynamicstage-perf918-crashed)
+
+## 4.5.938
+- /var/mobile/.dynamicstage-watchdog938-off : no per-stall lines (lag897 10 s summaries stay)
+- /var/mobile/.dynamicstage-core938-off : Back to 4.5.918
+- Latch: watchdog938 (/var/mobile/.dynamicstage-watchdog938-crashed)
+

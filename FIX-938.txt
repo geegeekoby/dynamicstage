@@ -1,0 +1,4 @@
+4.5.938 watchdog938 (feature 3: lag watchdog)
+Base: 4.5.918 (bak918). Version jumps to 938 because Kilo's GOLDEN 4.5.919 may be installed. New repo geegeekoby/dynamicstage.
+lag897 only gave one 10 s summary (worst stall, top gates for the whole window), so a stall's cause was not provable.
+Change: in the existing lag897 0.25 s main-queue tick (no new timer/thread/hook), a stall >100 ms logs 'watchdog938 main thread stalled N ms | gates during it T [top 3 since last tick] | last main line before: <text>'. DSTrace keeps the last main-thread line (120 chars) only while the sampler runs (SpringBoard). >3 s tagged sleep/screen off. Max 200 lines per run.

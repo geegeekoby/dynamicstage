@@ -1,5 +1,26 @@
 Package: com.recreated.dynamicstage
 Name: Dynamic Stage
+Version: 4.5.938
+Architecture: iphoneos-arm64
+Description: Stage Manager Reimagined for iPhone
+Depends: firmware (>= 14.0), mobilesubstrate (>= 0.9.5000), preferenceloader
+Conflicts: me.tomt000.stageduo
+Section: Tweaks
+Tag: compatible::ios16
+Author: Dynamic Stage Recreation
+Maintainer: Dynamic Stage Recreation
+Installed-Size: 5824
+Filename: debs/com.recreated.dynamicstage_4.5.938_iphoneos-arm64.deb
+Size: 1148888
+MD5sum: 36b08f8726f782c0eb6b5a8b159bb972
+SHA1: 26fae6081d25e4092e01fd01b1eaf75d83713e62
+SHA256: ccfe4dd52c7fc1a6220a33a54b8a97b3899c31bd06161e65af89dc0092e03612
+Icon: https://geegeekoby.github.io/dynamicstage/assets/icon.png
+Depiction: https://geegeekoby.github.io/dynamicstage/depiction.json
+SileoDepiction: https://geegeekoby.github.io/dynamicstage/depiction.json
+
+Package: com.recreated.dynamicstage
+Name: Dynamic Stage
 Version: 4.5.918
 Architecture: iphoneos-arm64
 Description: Stage Manager Reimagined for iPhone

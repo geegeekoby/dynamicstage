@@ -1,3 +1,6 @@
+## 4.5.938
+watchdog938: every main-thread stall over 100 ms gets its own log line at once: how long, which features ran during it, and the last thing logged before it (what was running). Stalls over 3 s are marked as sleep / screen off. Off: watchdog938-off, core938-off.
+
 ## 4.5.918
 4.5.918: perf918: the feature-check cache now also covers the 900+ features (they were re-checked through the whole chain on every call), cutting SpringBoard main-thread work. Off files still take effect within the same short window. Off: perf918-off, core918-off.
 
