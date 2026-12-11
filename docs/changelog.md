@@ -1,3 +1,6 @@
+## 4.5.962
+- tutfix962: walkthrough no longer falls back to the old pages or plays the old looping gesture demos; every page has a new picture of the current gestures (edge tab, picker, split + floating card, minimise, keyboard, strip, Stage Settings); Quick Setup / Customise choice always shown. Off: tutfix962-off, core962-off.
+
 ## 4.5.961
 - onboard961: rewritten first-run walkthrough ending in Quick Setup / Customise; Customise pages reuse the Stage Settings sheet with its live preview (Back, Skip, Done); Stage Settings Tools gains Show Tutorial Again. Off: onboard961-off, core961-off.
 

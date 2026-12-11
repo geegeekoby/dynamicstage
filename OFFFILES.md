@@ -970,3 +970,7 @@ Every file lives at `/var/mobile/.dynamicstage-<name>` (rootless also checks `/v
 ## 4.5.961
 - /var/mobile/.dynamicstage-onboard961-off — old walkthrough pages and Skip, no Show Tutorial Again row
 - /var/mobile/.dynamicstage-core961-off — back to 4.5.960
+
+## 4.5.962
+- /var/mobile/.dynamicstage-tutfix962-off — hides the walkthrough pictures (pages and text stay)
+- /var/mobile/.dynamicstage-core962-off — back to 4.5.961

@@ -1,0 +1,19 @@
+4.5.962 tutfix962 (on top of 961): the tutorial showed the old pictures.
+
+Cause (from the code and the published 961 deb):
+ - There is ONE walkthrough (DSIntroViewController). Both entry points, the first-run trigger
+   (Tweak.xm -> showIntroIfNeeded -> presentIntro) and Tools > Show Tutorial Again
+   (prefs961Replay -> presentIntro), build the same controller.
+ - In 961 the new page text was selected by a switch (if DS961On("onboard961") _steps = steps961) over
+   the OLD page array, which was still in the binary and still the fallback.
+ - The visual area on every page was DSIntroDemoView, the old looping demos for the pre-960
+   gestures (corner pull-up, hold for fullscreen, swipe the corner to put away). 961 reused those
+   demos for the new pages (e.g. Split and float played the corner-pull demo), so the screen still
+   acted out the old functions.
+Fix: the old page array is deleted; the pages are the 961 pages unconditionally. The old demos are
+never shown (view hidden, never played). New per-page picture (DSIntroVisual962: a device with the
+edge tab, cards, split divider, floating card, minimise chip, keyboard, strip with badges, settings
+sheet) that springs once per page change and then sits still (no timer, no loop). The Quick Setup /
+Customise choice no longer depends on a switch. A diagnostics line records the page count and first
+title each time the walkthrough is built. No setting is read or written by any of this.
+Off: /var/mobile/.dynamicstage-tutfix962-off (hides the pictures only), core962-off (back to 961).
