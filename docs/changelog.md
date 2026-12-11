@@ -1,3 +1,6 @@
+## 4.5.952
+- settings952: Stage Settings page inside SpringBoard (gear Quick Settings > Settings). Native iOS half-sheet with a live preview of your stage (split size, floating card size or Mini corner, edge tab height, dim, split bar), Split Size and Edge Tab Height sliders, a Floating Card picker, and switches for Haptics, Keep Alive, Accents, Pill Hint, Dim Behind Stages, Split Bar, Three Stages, Stage Sets and Strip Badges. No preference bundle. Off: /var/mobile/.dynamicstage-settings952-off (core952-off steps back to 951).
+
 ## 4.5.951
 - pip951: Mini floating card. "Mini (Corner)" in the floating card size menu makes the floating card a compact picture-in-picture style card in a screen corner. Drag it anywhere and it springs to the nearest corner when you let go. Picking Small/Medium/Large leaves Mini. Off: /var/mobile/.dynamicstage-pip951-off (core951-off steps back to 950).
 

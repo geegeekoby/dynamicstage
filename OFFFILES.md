@@ -930,3 +930,7 @@ Every file lives at `/var/mobile/.dynamicstage-<name>` (rootless also checks `/v
 ## 4.5.951
 - /var/mobile/.dynamicstage-pip951-off : no Mini size; floating card sizes as in 950
 - /var/mobile/.dynamicstage-core951-off : back to 4.5.950
+
+## 4.5.952
+- /var/mobile/.dynamicstage-settings952-off : no Settings page (gear sheet as in 951)
+- /var/mobile/.dynamicstage-core952-off : back to 4.5.951

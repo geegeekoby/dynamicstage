@@ -1,0 +1,11 @@
+4.5.952 settings952 (feature 16)
+In-SpringBoard settings page with live preview. No preference bundle, no new process, no new class.
+- Gear Quick Settings sheet gets "Settings" first; it opens (next main-queue turn) a plain UIViewController in a page sheet with the medium detent only (stage behind never scaled; undimmed via largestUndimmedDetentIdentifier com.apple.UIKit.medium). sheet828 already gives the presented sheet every touch.
+- Live preview: a small phone drawn with views (two halves at the split ratio, split bar, floating card centred at Small/Medium/Large or in the bottom-right corner for Mini, right-edge tab at its height, dim). Updates on every control change.
+- Split Size slider (30-70%): preview while sliding; on release sets DSDivider867Saved + divider867 file and lays out once (same calls as a divider release, only when quiet), plus sets949NoteRatio.
+- Floating Card segmented (Small/Medium/Large/+Mini when pip951 on): pip951Set + size833Apply (as the size menu).
+- Edge Tab Height slider: on release DS946SetTabFraction (rounded to 5%) + shelf layout (as the tabheight946 sheet).
+- Switches: DSToggle846Set for haptic834, keep829, accent846, hint846, dim943, divider867, three950, sets949, badge856.
+- UISwitch/UISlider/UISegmentedControl/UISheetPresentationControllerDetent via NSClassFromString (no new undefined symbols); refuses if any is missing. sheetPresentationController checked with respondsToSelector (no __isOSVersionAtLeast).
+Gate DS952On -> DS951On(core951). Off: settings952-off, core952-off. Latch settings952.
+No new hooks, ctor identical, no launch-time work.
