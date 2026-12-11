@@ -950,3 +950,7 @@ Every file lives at `/var/mobile/.dynamicstage-<name>` (rootless also checks `/v
 ## 4.5.956
 - /var/mobile/.dynamicstage-splitfix956-off : no bottom-card check, repair or close
 - /var/mobile/.dynamicstage-core956-off : back to 4.5.955
+
+## 4.5.957
+- /var/mobile/.dynamicstage-callmin957-off : calls no longer minimise the stages
+- /var/mobile/.dynamicstage-core957-off : back to 4.5.956

@@ -1,0 +1,3 @@
+4.5.957 callmin957
+Detection: NSNotificationCenter observers for TUCallCenterCallStatusChangedNotification / TUCallCenterVideoCallStatusChangedNotification, added once from noteStageUse (first stage use, not launch); a start = [[TUCallCenter sharedInstance] currentCalls].count going 0 -> >0. Action: minimiseVisibleStages: (existing path) when a stage is open, DSCallStepAsideActive()/DSCallGuardActive() are NO and no drag/minimise/home gesture runs (retry 4 x 0.3 s). No restore on call end. Log cap 60.
+Off: callmin957-off, core957-off.
