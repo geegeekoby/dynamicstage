@@ -1,3 +1,6 @@
+## 4.5.948
+inject948 (packaging only, no code change): on phones where TweakInject is a real folder, install now also copies the SpringBoard tweak (DynamicStage.plist first, then DynamicStage.dylib) there, replacing any older copy, so the edge tab loads again. Removing the package removes those copies. Off: create /var/mobile/.dynamicstage-inject948-off before installing.
+
 ## 4.5.947
 probe947 (diagnostic): once after a respring, at the first stage use, logs whether this iPhone's iOS has the parts needed for the next features (pre-warm, auto-split during a call, opening a banner on a stage). Nothing changes. Off: probe947-off, core947-off.
 
