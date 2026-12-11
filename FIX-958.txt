@@ -1,0 +1,3 @@
+4.5.958 linkstage958
+Probe: shelf s826Build (strip open) -> linkProbe958 -> UIPasteboard generalPasteboard changeCount (== used count: hidden; == cached count: cached result, no read) -> hasURLs -> URL; http/https + host only. Tap (tag 7): Safari already on a card -> UIOpenURLAction initWithURL: sent with FBScene sendActions: (respondsToSelector guards; no route = log, never a full-screen open); else empty stage -> existing direct852 / launchEntry slot 0; else one hosted card -> beginStageOnHalf:1 + launchEntry slot 1; the pending link is delivered 0.7 s after attachHostedAppForSlot sees Safari. Used change count stays hidden. Only the domain is logged. Cap 60.
+Off: linkstage958-off, core958-off.

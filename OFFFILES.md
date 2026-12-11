@@ -954,3 +954,7 @@ Every file lives at `/var/mobile/.dynamicstage-<name>` (rootless also checks `/v
 ## 4.5.957
 - /var/mobile/.dynamicstage-callmin957-off : calls no longer minimise the stages
 - /var/mobile/.dynamicstage-core957-off : back to 4.5.956
+
+## 4.5.958
+- /var/mobile/.dynamicstage-linkstage958-off : no Open copied link button, no pasteboard check
+- /var/mobile/.dynamicstage-core958-off : back to 4.5.957
