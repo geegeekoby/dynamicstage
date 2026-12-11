@@ -899,3 +899,8 @@ Every file lives at `/var/mobile/.dynamicstage-<name>` (rootless also checks `/v
 - /var/mobile/.dynamicstage-dimfix944-off : 943 dim also with the floating card (double dim)
 - /var/mobile/.dynamicstage-core944-off : Back to 4.5.943
 - Latch: dimfix944 (/var/mobile/.dynamicstage-dimfix944-crashed)
+
+## 4.5.945
+- /var/mobile/.dynamicstage-flick945-off : no flick-left restore on the tab (944)
+- /var/mobile/.dynamicstage-core945-off : Back to 4.5.944
+- Latch: flick945 (/var/mobile/.dynamicstage-flick945-crashed)

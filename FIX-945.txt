@@ -1,0 +1,3 @@
+4.5.945 flick945 (feature 9: edge tab swipe gestures)
+Existing (code): cycle857 swipe up/down on the closed tab cycles / swaps / restores cards. Missing: flick left to restore the last minimised card.
+Change (springboard/DSStageShelfView.m): one left UISwipeGestureRecognizer on the tab control (_notch), installed in install837 next to cycle857 (after stayed-up, needs cycle857 on). Handler = cycle857's restore path (willOpenHandler then cardTapHandler(1 top / 0 bottom)). Last minimised = the newest parked NO->YES change seen in reload826 (only one minimised -> that one). Public UIKit only.

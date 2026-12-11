@@ -1,3 +1,6 @@
+## 4.5.945
+flick945: flick left on the edge tab to bring back the card you minimised last (swipe up/down on the tab still cycles the cards). Off: flick945-off, core945-off.
+
 ## 4.5.944
 dimfix944: with the floating card on screen, the 943 dim stays out because the floating card already dims the app behind it (no double dim). Off: dimfix944-off, core944-off.
 
