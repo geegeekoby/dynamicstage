@@ -1,0 +1,8 @@
+4.5.951 pip951 (feature 7)
+Mini floating card snapping to corners.
+- size833 menu gets "Mini (Corner)" (shown only when pip951 is on). Choosing it saves mini=1 in com.recreated.dynamicstage.pip951.plist and re-lays the card out through size833Apply (same quiet-state checks). Choosing Small/Medium/Large sets mini=0 first.
+- size833Frame: when mini, the rest frame becomes 76% width x 60% height of the half card, placed in a corner of the safe room (8 pt sides, 54 pt top, 34 pt bottom): top corner if the rest frame is in the upper half, otherwise bottom; left/right from the saved side. Refuses below 120x120 (falls back to the normal size path).
+- floatRestForFrame: when mini and the floating card is active (not drag-split), returns 1 (top) or 2 (bottom) by the release height, never 0 or -1 (no centre, no swap with a half). The side (left/right) is taken from the release point and saved.
+- The existing float drag/release spring and resizeHostOnCard are reused, so the scene is resized once after the snap, as with every float rest.
+Gate DS951On -> DS950On(core950). Off: pip951-off, core951-off. Latch pip951.
+No new hooks, ctor identical, no launch-time work.

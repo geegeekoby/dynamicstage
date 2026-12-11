@@ -1,3 +1,6 @@
+## 4.5.951
+- pip951: Mini floating card. "Mini (Corner)" in the floating card size menu makes the floating card a compact picture-in-picture style card in a screen corner. Drag it anywhere and it springs to the nearest corner when you let go. Picking Small/Medium/Large leaves Mini. Off: /var/mobile/.dynamicstage-pip951-off (core951-off steps back to 950).
+
 ## 4.5.950
 - three950: three stages together. With the floating card resting on the top or bottom half (clear of the split bar), the split bar stays usable, and the floating card follows its half when you resize. Off: /var/mobile/.dynamicstage-three950-off (core950-off steps back to 949).
 

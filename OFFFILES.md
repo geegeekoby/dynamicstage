@@ -926,3 +926,7 @@ Every file lives at `/var/mobile/.dynamicstage-<name>` (rootless also checks `/v
 ## 4.5.950
 - /var/mobile/.dynamicstage-three950-off : split bar hidden while a floating card is open (as 949)
 - /var/mobile/.dynamicstage-core950-off : back to 4.5.949
+
+## 4.5.951
+- /var/mobile/.dynamicstage-pip951-off : no Mini size; floating card sizes as in 950
+- /var/mobile/.dynamicstage-core951-off : back to 4.5.950
