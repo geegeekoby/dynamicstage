@@ -1,3 +1,6 @@
+## 4.5.946
+tabheight946: choose where the edge tab sits on the right edge (gear > Quick Settings > Edge Tab Height: higher, middle or lower). Middle stays the default. Off: tabheight946-off, core946-off.
+
 ## 4.5.945
 flick945: flick left on the edge tab to bring back the card you minimised last (swipe up/down on the tab still cycles the cards). Off: flick945-off, core945-off.
 
