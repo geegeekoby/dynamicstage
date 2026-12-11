@@ -922,3 +922,7 @@ Every file lives at `/var/mobile/.dynamicstage-<name>` (rootless also checks `/v
 ## 4.5.949
 - /var/mobile/.dynamicstage-sets949-off : stage sets keep no split size (pairs open at the current size)
 - /var/mobile/.dynamicstage-core949-off : back to 4.5.948
+
+## 4.5.950
+- /var/mobile/.dynamicstage-three950-off : split bar hidden while a floating card is open (as 949)
+- /var/mobile/.dynamicstage-core950-off : back to 4.5.949

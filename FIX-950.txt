@@ -1,0 +1,6 @@
+4.5.950 three950 (feature 6)
+The three cards (top, bottom, floating) already coexisted; what was missing was resizing the split with the floating card open.
+- divider867Refusal: _splitMode still refuses. _floatActive is allowed only when DS950On and the floating card's frame (in root coords) does not intersect the split-bar touch area (120x24, +6 pt above/below). A centred floating card still hides the bar, so the bar can never steal touches from the card.
+- On bar release: after laying out slots 0 and 1, slot 2 (floating scene) is laid out once too, so the floating card follows its half (its frame comes from fixedHalfFrame/splitPairFrame, which read the divider ratio).
+Gate DS950On -> DS949On(core949). Off: three950-off, core950-off. Latch three950.
+No new hooks, ctor identical, no launch-time work.

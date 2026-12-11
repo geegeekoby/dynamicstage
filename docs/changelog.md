@@ -1,3 +1,6 @@
+## 4.5.950
+- three950: three stages together. With the floating card resting on the top or bottom half (clear of the split bar), the split bar stays usable, and the floating card follows its half when you resize. Off: /var/mobile/.dynamicstage-three950-off (core950-off steps back to 949).
+
 ## 4.5.949
 - sets949: stage sets. Each Stage History pair now keeps its split size (30-70 %), saved when the pair is noted and updated when you let go of the split bar with that pair on screen. Opening a pair from Stage History puts its split size back. Off: /var/mobile/.dynamicstage-sets949-off (core949-off steps back to 948).
 
