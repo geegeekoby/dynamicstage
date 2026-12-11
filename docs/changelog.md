@@ -1,3 +1,6 @@
+## 4.5.955
+- vis955: logging only. Whenever the Mini floating card is turned on or off, shown, moved (released) or refitted, both split cards and the Mini card are written (alpha, hidden, window, frame, transform, layer opacity, app view present / in the card / alpha / hidden, hosting flag, placeholder, picture), plus the z-order of the stage views and the rims, at the event and 0.6 s later. At most 150 lines per start. No behaviour change. Off: /var/mobile/.dynamicstage-vis955-off (core955-off steps back to 954).
+
 ## 4.5.954
 - prewarm954: pre-warm. Once per start, 45 s after your first stage use, the app you stage most (from Stage History) is started in the background (open option __ActivateSuspended), so the next stage tap finds it running. Never at start; skipped when memory pressure is not normal, when the app already runs, or when a gesture / call / drag is busy. One line before and one 4 s after record the result and that the front app did not change. Off: /var/mobile/.dynamicstage-prewarm954-off (core954-off steps back to 953).
 
