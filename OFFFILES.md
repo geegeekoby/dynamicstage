@@ -966,3 +966,7 @@ Every file lives at `/var/mobile/.dynamicstage-<name>` (rootless also checks `/v
 ## 4.5.960
 - /var/mobile/.dynamicstage-sheet960-off — 959 sheet back, gear shows the Quick Settings menu again
 - /var/mobile/.dynamicstage-core960-off — back to 4.5.959
+
+## 4.5.961
+- /var/mobile/.dynamicstage-onboard961-off — old walkthrough pages and Skip, no Show Tutorial Again row
+- /var/mobile/.dynamicstage-core961-off — back to 4.5.960

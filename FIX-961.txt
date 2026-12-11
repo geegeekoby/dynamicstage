@@ -1,0 +1,22 @@
+4.5.961 onboard961 (on top of 960; owner request after 960)
+
+Walkthrough (DSIntroViewController; same window/rendering path, same trigger):
+ - Trigger unchanged: Tweak.xm full install -> 20 s -> showIntroIfNeeded -> 8 s -> presentIntro,
+   only when the "introShown" pref is NO, the device is unlocked and no stage is open.
+   presentIntro writes introShown=YES first. Users who already saw it never get it again.
+ - New pages: Dynamic Stage / Open a stage / Pick and pin / Split and float / Minimise and
+   restore / Typing / The strip / Stage Settings / "How would you like to start?".
+ - Skip jumps to the choice page. Choice: "Quick Setup" (writes nothing: keeps the current setup,
+   which on a fresh install is the defaults, then finishes) or "Customise".
+ - Customise presents the 960 Stage Settings sheet over the walkthrough in guided mode:
+   pinned live preview, one section per page (Layout, Appearance, Apps on the Stage, Features)
+   with the same controls/keys/writes, Back / "n of 4" / Next->Done bar, Skip in the header,
+   large detent, no swipe-to-dismiss. Done or Skip dismisses it and ends the walkthrough.
+   If it can't be shown, the walkthrough just finishes.
+ - Idle watchdog (existing 30 s timer while the walkthrough is up) counts the Customise pages as
+   activity so the walkthrough cannot time out from under them.
+Stage Settings sheet: Tools gains "Show Tutorial Again" (dismisses the sheet, presents the
+walkthrough).
+No new hooks, ctors, +load, launch work, threads or timers.
+Off: /var/mobile/.dynamicstage-onboard961-off  (old walkthrough text and Skip; no replay row)
+     /var/mobile/.dynamicstage-core961-off     (back to 960)

@@ -1,3 +1,6 @@
+## 4.5.961
+- onboard961: rewritten first-run walkthrough ending in Quick Setup / Customise; Customise pages reuse the Stage Settings sheet with its live preview (Back, Skip, Done); Stage Settings Tools gains Show Tutorial Again. Off: onboard961-off, core961-off.
+
 ## 4.5.960
 - sheet960: gear opens Stage Settings directly (Quick Settings items moved in; new Tools section with Export Log and Unhide All Apps); Advanced removed; hero preview pinned above the list and now illustrates every row with a glow on touch/change. Off: sheet960-off, core960-off.
 
