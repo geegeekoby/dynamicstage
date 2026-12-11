@@ -1,3 +1,6 @@
+## 4.5.943
+dim943: while a stage card is open over a full-screen app, the app behind gets a light iOS-style dim that fades in and out. Touches still go straight through to the app. Cards keep their shadow and spring animations. Off: dim943-off, core943-off.
+
 ## 4.5.942
 hapticall942: the Haptics switch in Quick Settings now turns off every stage haptic, including drag start, drop/snap, minimise and restore (it used to cover only the strip, swap and size buttons). Haptics stay light and on by default. Off: hapticall942-off, core942-off.
 

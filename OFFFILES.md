@@ -889,3 +889,8 @@ Every file lives at `/var/mobile/.dynamicstage-<name>` (rootless also checks `/v
 - /var/mobile/.dynamicstage-hapticall942-off : Haptics switch covers only the strip/swap/size ticks again (941)
 - /var/mobile/.dynamicstage-core942-off : Back to 4.5.941
 - Latch: hapticall942 (/var/mobile/.dynamicstage-hapticall942-crashed)
+
+## 4.5.943
+- /var/mobile/.dynamicstage-dim943-off : no dim behind the cards (942)
+- /var/mobile/.dynamicstage-core943-off : Back to 4.5.942
+- Latch: dim943 (/var/mobile/.dynamicstage-dim943-crashed)

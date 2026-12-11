@@ -1,0 +1,3 @@
+4.5.943 dim943 (feature 15: springs, card shadow, dim behind)
+Existing (code): card shadow (DSStageContainerView _shadowView, look834) and spring animations (spring834, usingSpringWithDamping) are already in. Missing: the dim on the app behind.
+Change: dim943Sync, run at the start of every divider867Sync (layout passes + refreshShelf): a black UIView at index 0 of the stage root, alpha 0.14 when stage open (Overlay) + a visible hosted card + a front full-screen app (frontApplication, existing _accessibilityFrontMostApplication path) + no call / home gesture; else 0. userInteractionEnabled NO (hit test skips it: touches pass through as before). 0.25 s fade, none with Reduce Motion. Public UIKit only.
