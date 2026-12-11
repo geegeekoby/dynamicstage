@@ -1,3 +1,6 @@
+## 4.5.939
+detent939: dragging the split bar now clicks onto 1/3, 1/2 and 2/3 as you drag, with a light haptic at each (like an iOS detent), not only when you let go. Respects the Haptics switch. Off: detent939-off, core939-off.
+
 ## 4.5.938
 watchdog938: every main-thread stall over 100 ms gets its own log line at once: how long, which features ran during it, and the last thing logged before it (what was running). Stalls over 3 s are marked as sleep / screen off. Off: watchdog938-off, core938-off.
 

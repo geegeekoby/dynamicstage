@@ -869,3 +869,8 @@ Every file lives at `/var/mobile/.dynamicstage-<name>` (rootless also checks `/v
 - /var/mobile/.dynamicstage-core938-off : Back to 4.5.918
 - Latch: watchdog938 (/var/mobile/.dynamicstage-watchdog938-crashed)
 
+
+## 4.5.939
+- /var/mobile/.dynamicstage-detent939-off : bar moves freely while dragging, snaps only at release (938)
+- /var/mobile/.dynamicstage-core939-off : Back to 4.5.938
+- Latch: detent939 (/var/mobile/.dynamicstage-detent939-crashed)

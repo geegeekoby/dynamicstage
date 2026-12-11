@@ -1,0 +1,3 @@
+4.5.939 detent939 (feature 5: split bar snap points)
+Existing (code): divsnap877 snaps the release to 1/3, 1/2, 2/3 within 4% (clamped 30-70%) with a light tick; nothing during the drag.
+Change (springboard/DSStageManager+Divider.m divider867Panned:, Changed only): same stops and 4% zone; line and grabber hold on the stop while inside it; one haptic834:3 (native703 soft tick, Haptics switch, 0.12 s guard) on entering a stop. Needs divsnap877 on. No new hooks/selectors (UIGestureRecognizer state only).
