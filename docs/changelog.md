@@ -1,3 +1,6 @@
+## 4.5.940
+selftest940: after a respring, the first time you use the stage, the log gets a clear PASS / OFF / FAIL report: the iOS parts the tweak needs are present, the home press method exists, which features are on, which are switched off by an off file, and which were turned off by a crash. Off: selftest940-off, core940-off.
+
 ## 4.5.939
 detent939: dragging the split bar now clicks onto 1/3, 1/2 and 2/3 as you drag, with a light haptic at each (like an iOS detent), not only when you let go. Respects the Haptics switch. Off: detent939-off, core939-off.
 
