@@ -1,3 +1,6 @@
+## 4.5.960
+- sheet960: gear opens Stage Settings directly (Quick Settings items moved in; new Tools section with Export Log and Unhide All Apps); Advanced removed; hero preview pinned above the list and now illustrates every row with a glow on touch/change. Off: sheet960-off, core960-off.
+
 ## 4.5.959
 - prefs959: Settings page keeps only Enabled; Stage Appearance, App Size, Pinned Rows, Close App After, Remembered Recent Apps and the six Features switches (now under Advanced) moved into the redesigned Stage Settings sheet (hero live preview, icon rows, pull-down menus, medium/large detents). Copy-log button in the picker is always hidden. Off: prefs959-off, core959-off.
 

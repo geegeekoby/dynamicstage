@@ -1,0 +1,23 @@
+4.5.960 sheet960 (on top of 959; owner t401u + steering)
+
+Stage Settings sheet:
+ - The gear (strip gear and the picker's gear, both through toggles846Show) opens Stage Settings
+   directly. The Quick Settings menu still appears only if the sheet can't be presented
+   (prefs959Show returns NO) or with sheet960-off.
+ - Moved from Quick Settings into the sheet: Keep Alive / Haptics / Accents / Pill Hint (already
+   Features switches), Edge Tab Height (already Layout slider), Settings (is the sheet), and a new
+   Tools section: Export Log (same body, factored into export941SaveLog) and Unhide All Apps (N)
+   (shown when apps are hidden, same body, hide858UnhideAllRun).
+ - Advanced section removed. The six t825 features stay at their default (on); existing off files
+   and t825_ prefs are untouched; no UI changes them.
+ - Hero preview pinned in a fixed region under the title (140 pt), with a hairline and a 14 pt fade
+   where the list scrolls under it; only the list scrolls.
+ - Preview illustrates every row: split, floating card size (Mini in a corner; card shown briefly
+   when changed if no third stage), edge tab position, appearance, app size, pinned rows, chips for
+   Close App After and Remembered Recent Apps, Keep Alive "Kept loaded" chip, Stage Sets "Saved set"
+   chip, strip with badge dots, accent tint on cards, pill glow on the tab, dim layer, split bar,
+   Three Stages floating card, haptic ripple.
+ - Touching or changing a row glows/pops the matching part once (layer animations only). No timers
+   or idle animation; one dispatch_after per Floating Card / Three Stages change to settle the card.
+Off: /var/mobile/.dynamicstage-sheet960-off  (959 sheet; gear shows Quick Settings again)
+     /var/mobile/.dynamicstage-core960-off   (back to 959)

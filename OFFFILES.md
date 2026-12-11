@@ -962,3 +962,7 @@ Every file lives at `/var/mobile/.dynamicstage-<name>` (rootless also checks `/v
 ## 4.5.959
 - /var/mobile/.dynamicstage-prefs959-off — old 952 Stage Settings sheet; copy-log button follows hideCopyLogs825 again (Settings page stays reduced)
 - /var/mobile/.dynamicstage-core959-off — back to 4.5.958
+
+## 4.5.960
+- /var/mobile/.dynamicstage-sheet960-off — 959 sheet back, gear shows the Quick Settings menu again
+- /var/mobile/.dynamicstage-core960-off — back to 4.5.959
