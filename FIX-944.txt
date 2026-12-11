@@ -1,0 +1,3 @@
+4.5.944 dimfix944 (fix for 943)
+Proven (code): dim862 (4.5.862) already puts a 0.15 dim under the floating card (DSStageManager.m dim862Sync); 943's root dim (0.14) was added on top when the floating card is open -> double dim.
+Change: dim943Sync treats 'floating card visible + dim862 on' as no-dim. Nothing else.

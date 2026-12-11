@@ -1,3 +1,6 @@
+## 4.5.944
+dimfix944: with the floating card on screen, the 943 dim stays out because the floating card already dims the app behind it (no double dim). Off: dimfix944-off, core944-off.
+
 ## 4.5.943
 dim943: while a stage card is open over a full-screen app, the app behind gets a light iOS-style dim that fades in and out. Touches still go straight through to the app. Cards keep their shadow and spring animations. Off: dim943-off, core943-off.
 
