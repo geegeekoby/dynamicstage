@@ -1,3 +1,6 @@
+## 4.5.947
+probe947 (diagnostic): once after a respring, at the first stage use, logs whether this iPhone's iOS has the parts needed for the next features (pre-warm, auto-split during a call, opening a banner on a stage). Nothing changes. Off: probe947-off, core947-off.
+
 ## 4.5.946
 tabheight946: choose where the edge tab sits on the right edge (gear > Quick Settings > Edge Tab Height: higher, middle or lower). Middle stays the default. Off: tabheight946-off, core946-off.
 

@@ -909,3 +909,8 @@ Every file lives at `/var/mobile/.dynamicstage-<name>` (rootless also checks `/v
 - /var/mobile/.dynamicstage-tabheight946-off : tab always in the middle (945)
 - /var/mobile/.dynamicstage-core946-off : Back to 4.5.945
 - Latch: tabheight946 (/var/mobile/.dynamicstage-tabheight946-crashed)
+
+## 4.5.947
+- /var/mobile/.dynamicstage-probe947-off : no probe947 lines
+- /var/mobile/.dynamicstage-core947-off : Back to 4.5.946
+- Latch: probe947 (/var/mobile/.dynamicstage-probe947-crashed)

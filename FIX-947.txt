@@ -1,0 +1,2 @@
+4.5.947 probe947 (diagnostic, feasibility for features 2, 13, 14)
+The rules need every new selector verified on 20F75; the box has no 20F75 dyld cache or headers, so pre-warm (FBSOpenApplicationService / SBApplicationController / FBProcessManager), call state (TUCallCenter / SBTelephonyManager) and banner (SBNotificationBannerDestination / SBBannerManager / NC*) candidates are looked up on the phone, as probe899 did for home903. objc_getClass + instancesRespondToSelector / respondsToSelector only; nothing called. Once, at first stage use.

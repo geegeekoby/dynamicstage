@@ -6,12 +6,12 @@ Codename: ios
 Architectures: iphoneos-arm64
 Components: main
 Description: Stage Manager Reimagined for iPhone, rebuilt for rootless jailbreaks
-Date: Fri, 11 Dec 2026 13:25:50 GMT
+Date: Fri, 11 Dec 2026 13:28:04 GMT
 MD5Sum:
- 1779ffd518b224ac93c2861a7340e998 8389 Packages
- 280d783258803824dae1994d25eb1127 1464 Packages.gz
- fefa5578cd42e24c3f790ae4d66bf281 1698 Packages.bz2
+ 74151601bc2a87a36f4564aacca3a1bf 9228 Packages
+ 6f0f104bd85073bdfbb5f9d7ad62c9b4 1573 Packages.gz
+ 2c49c519266d0f21a14a7c904370d717 1807 Packages.bz2
 SHA256:
- 86dc6a37cfe96bf99e8c35c8d7c97cb2239aff765616fbaf461ca4fbf97365d4 8389 Packages
- a51976b909df65a3b4116d962e275566877f67d561ad45464455d394400ec1eb 1464 Packages.gz
- 84cb1290b593e5522ad214a57559f341eaa2a7969d546c2f8f82f41a39cd60e5 1698 Packages.bz2
+ b6e9b7d3d64a9d713c3c9767cf494e4bc7e1fdd0b6698a525c23cb06ebf0adaa 9228 Packages
+ b9c39962d66fe8a7262ed192f64240bc9a337b3057a85c3a1bb1b814dfac1b27 1573 Packages.gz
+ 50c031634933429155712ac0339aa262ea6fa4576c72fd42b4ddd084f329bebd 1807 Packages.bz2
