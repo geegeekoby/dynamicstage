@@ -1,0 +1,2 @@
+4.5.941 export941 (feature 19: one-tap log export from the picker gear)
+Existing: the picker's Copy Logs button (clipboard only). Change: toggles846Show (gear Quick Settings sheet) gets an 'Export Log' UIAlertAction: same text as copyLogsTapped, written to /var/mobile/Documents/DynamicStage Logs/DynamicStage-<build>-<time>.txt (UTF-8, atomic), oldest beyond 5 removed, also put on UIPasteboard. Main thread, on tap only. Public Foundation/UIKit only.

@@ -879,3 +879,8 @@ Every file lives at `/var/mobile/.dynamicstage-<name>` (rootless also checks `/v
 - /var/mobile/.dynamicstage-selftest940-off : no self-test report
 - /var/mobile/.dynamicstage-core940-off : Back to 4.5.939
 - Latch: selftest940 (/var/mobile/.dynamicstage-selftest940-crashed)
+
+## 4.5.941
+- /var/mobile/.dynamicstage-export941-off : no Export Log in the gear sheet
+- /var/mobile/.dynamicstage-core941-off : Back to 4.5.940
+- Latch: export941 (/var/mobile/.dynamicstage-export941-crashed)
