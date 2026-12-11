@@ -1,0 +1,11 @@
+.theos/
+packages/
+agent-tools/
+*.dSYM/
+research/
+tools/__pycache__/
+.vercel
+
+!packages/
+!packages/*.deb
+api/package-index.json
