@@ -1,3 +1,6 @@
+## 4.5.954
+- prewarm954: pre-warm. Once per start, 45 s after your first stage use, the app you stage most (from Stage History) is started in the background (open option __ActivateSuspended), so the next stage tap finds it running. Never at start; skipped when memory pressure is not normal, when the app already runs, or when a gesture / call / drag is busy. One line before and one 4 s after record the result and that the front app did not change. Off: /var/mobile/.dynamicstage-prewarm954-off (core954-off steps back to 953).
+
 ## 4.5.953
 - vis953: logging only. Each card's alpha / hidden / window / frame, its app view (in the card, alpha, hidden, frame), the host's hosting flag, the launch placeholder and the remembered picture are now written when a card gets an app, at the existing 2 s hosting check, when the app restarts inside a card (with a hosting recheck 2.5 s later), and when the strip opens. The floating card's base and used frame (and Mini or size) is logged once per change. The previous session's trace kept across a respring grows from 80 KB to 200 KB (max 2500 lines). At most 300 vis953 lines per start. No behaviour change. Off: /var/mobile/.dynamicstage-vis953-off (core953-off steps back to 952).
 

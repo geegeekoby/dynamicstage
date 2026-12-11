@@ -938,3 +938,7 @@ Every file lives at `/var/mobile/.dynamicstage-<name>` (rootless also checks `/v
 ## 4.5.953
 - /var/mobile/.dynamicstage-vis953-off : no vis953 lines and the previous-session trace goes back to 80 KB
 - /var/mobile/.dynamicstage-core953-off : back to 4.5.952
+
+## 4.5.954
+- /var/mobile/.dynamicstage-prewarm954-off : no pre-warm
+- /var/mobile/.dynamicstage-core954-off : back to 4.5.953
