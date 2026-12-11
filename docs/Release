@@ -6,12 +6,12 @@ Codename: ios
 Architectures: iphoneos-arm64
 Components: main
 Description: Stage Manager Reimagined for iPhone, rebuilt for rootless jailbreaks
-Date: Fri, 11 Dec 2026 13:15:22 GMT
+Date: Fri, 11 Dec 2026 13:17:02 GMT
 MD5Sum:
- 8532a1bbb0b40111b98169532ca9ef64 4194 Packages
- 287e89514885baa06717a660d990097b 938 Packages.gz
- 3898b94181bd6c4a1ec0605a808c80eb 1175 Packages.bz2
+ af1c3060f94677c215a68bdfe258ba82 5033 Packages
+ 6c150e7b8fd1bf5c51e89bb431e39074 1041 Packages.gz
+ bfa01bc9dd3017ab66cb362f87af07f9 1269 Packages.bz2
 SHA256:
- 8a92b494b908eca6b7f07de1d9614a6c08f595c3f135a55a476e18377a445522 4194 Packages
- 5ae02c7fdb6acbd0dfcb3b3de5ccddc4c4da2db2cf14ca5c349d1c79992b0ed2 938 Packages.gz
- e4ded17d18b3bcc7808c923c3c6e0a2ce1a4a930665925bf61844061d4af3083 1175 Packages.bz2
+ b6b915b491084981c7be45fa9ae325859f4c4bfe8e7732adb4ca13dd1fbac8a7 5033 Packages
+ a27de16ac3047635f93ec8292b595aa280ee24fb03cfac868288bf66ef260cc9 1041 Packages.gz
+ 1ceb66167debaa5453cd679235a213f6edb2b7b705d12e09c15e0b94c66b774b 1269 Packages.bz2

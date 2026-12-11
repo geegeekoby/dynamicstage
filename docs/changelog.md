@@ -1,3 +1,6 @@
+## 4.5.942
+hapticall942: the Haptics switch in Quick Settings now turns off every stage haptic, including drag start, drop/snap, minimise and restore (it used to cover only the strip, swap and size buttons). Haptics stay light and on by default. Off: hapticall942-off, core942-off.
+
 ## 4.5.941
 export941: the stage gear (Quick Settings) has Export Log: one tap saves the full log as a file in Files > On My iPhone > DynamicStage Logs (newest 5 kept) and copies it, ready to upload. Off: export941-off, core941-off.
 

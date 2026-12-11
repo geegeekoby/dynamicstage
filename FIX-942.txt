@@ -1,0 +1,3 @@
+4.5.942 hapticall942 (feature 17: light haptics on snap, minimise, restore and swap, respecting the Haptics switch)
+Existing (code): snap (divider, drop) / minimise / restore / swap already tick via native703Haptic (light/soft, 0.12 s guard). But drag start (Gestures.m:1333), drop/minimise (Gestures.m:1740) and restore (MinimiseRestore.m:588) call native703Haptic directly, so haptic834-off (the Haptics switch) did not silence them.
+Change: native703Haptic: returns early when haptic834 is off (only while hapticall942 is on). No new selectors.

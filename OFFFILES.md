@@ -884,3 +884,8 @@ Every file lives at `/var/mobile/.dynamicstage-<name>` (rootless also checks `/v
 - /var/mobile/.dynamicstage-export941-off : no Export Log in the gear sheet
 - /var/mobile/.dynamicstage-core941-off : Back to 4.5.940
 - Latch: export941 (/var/mobile/.dynamicstage-export941-crashed)
+
+## 4.5.942
+- /var/mobile/.dynamicstage-hapticall942-off : Haptics switch covers only the strip/swap/size ticks again (941)
+- /var/mobile/.dynamicstage-core942-off : Back to 4.5.941
+- Latch: hapticall942 (/var/mobile/.dynamicstage-hapticall942-crashed)
