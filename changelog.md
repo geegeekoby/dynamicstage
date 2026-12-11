@@ -1,3 +1,6 @@
+## 4.5.949
+- sets949: stage sets. Each Stage History pair now keeps its split size (30-70 %), saved when the pair is noted and updated when you let go of the split bar with that pair on screen. Opening a pair from Stage History puts its split size back. Off: /var/mobile/.dynamicstage-sets949-off (core949-off steps back to 948).
+
 ## 4.5.948
 inject948 (packaging only, no code change): on phones where TweakInject is a real folder, install now also copies the SpringBoard tweak (DynamicStage.plist first, then DynamicStage.dylib) there, replacing any older copy, so the edge tab loads again. Removing the package removes those copies. Off: create /var/mobile/.dynamicstage-inject948-off before installing.
 

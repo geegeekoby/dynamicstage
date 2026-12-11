@@ -1,0 +1,7 @@
+4.5.949 sets949 (feature 8, in-tweak part)
+Stage History pairs (hist866) now remember the split size (divider867 ratio, clamped 30-70 %).
+- Saved: on first note of the pair, and on every split-bar release with that pair on screen (updates the matching entry).
+- Restored: tapping a pair in Stage History arms a pending set (20 s); when both cards hold that pair (hist866Note), the ratio is applied 0.6 s later if divider867Refusal is nil, laid out once with the divider spring.
+- Home screen / Shortcut launching: NOT shipped. It needs a URL scheme or App Intent in a new process (app or extension); rules forbid new processes.
+Gate DS949On -> DS947On(core947) (948 had no gate). Off: sets949-off, core949-off. Latch sets949.
+No new hooks, ctor identical, no launch-time work.

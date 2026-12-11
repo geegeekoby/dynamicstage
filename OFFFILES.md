@@ -918,3 +918,7 @@ Every file lives at `/var/mobile/.dynamicstage-<name>` (rootless also checks `/v
 ## 4.5.948
 - /var/mobile/.dynamicstage-inject948-off : the install script skips the SpringBoard copy into TweakInject (a runtime off file cannot stop an install script; to roll back an installed copy delete DynamicStage.dylib and DynamicStage.plist from /var/jb/usr/lib/TweakInject)
 - No core948-off: this build changes only the install scripts (no code to step back); 4.5.947 behaviour = install 947.
+
+## 4.5.949
+- /var/mobile/.dynamicstage-sets949-off : stage sets keep no split size (pairs open at the current size)
+- /var/mobile/.dynamicstage-core949-off : back to 4.5.948
